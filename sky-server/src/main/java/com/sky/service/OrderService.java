@@ -91,4 +91,10 @@ public interface OrderService {
      * @param id
      */
     void finishOrder(Long id);
+
+    /**
+     * 催单
+     * @param id
+     */
+    void reminder(Long id);
 }
