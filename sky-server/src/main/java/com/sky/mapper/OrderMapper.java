@@ -2,6 +2,7 @@ package com.sky.mapper;
 
 
 import com.github.pagehelper.Page;
+import com.sky.dto.GoodsSalesDTO;
 import com.sky.dto.OrdersPageQueryDTO;
 import com.sky.entity.Orders;
 import com.sky.vo.OrderVO;
@@ -70,4 +71,10 @@ public interface OrderMapper {
 
     // 营业额统计 统计指定时间区间内的订单总金额
     Double sumByMap(Map map);
+
+    // 订单统计 统计指定时间区间内的订单数量
+    Integer countOrdersByMap(Map map);
+
+    // 统计指定时间区间内的销量前十数据
+    List<GoodsSalesDTO> getSalesTop10(LocalDateTime begin, LocalDateTime end);
 }
